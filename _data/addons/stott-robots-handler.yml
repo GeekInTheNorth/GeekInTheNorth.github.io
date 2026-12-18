@@ -1,6 +1,6 @@
 # Stott Robots Handler product data, used by the product page (layout: product), the home page and llms.txt.
-# Download counts and versions are not kept here: assets/js/nuget-downloads.js fetches them live
-# from nuget.org and the Optimizely NuGet feed. Point text allows inline markdown.
+# Download counts and versions are not kept here: they are in _data/nuget.yml, keyed by package_id.
+# Point text allows inline markdown.
 name: "Stott Robots Handler"
 category: "Stott Robots Handler"
 page: "/article/list/stott-robots-handler"

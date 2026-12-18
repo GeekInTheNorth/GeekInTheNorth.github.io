@@ -1,0 +1,17 @@
+# NuGet figures for each add-on, updated by hand. Keyed by package ID (package_id in _data/addons/).
+# Values are shown exactly as written, so round them here.
+# total_downloads is nuget.org and the Optimizely feed added together, shown on the home page.
+
+# Stott Security
+Stott.Security.Optimizely:
+  version: "7.2.0"
+  nuget_downloads: "131,000+"
+  optimizely_downloads: "68,500+"
+  total_downloads: "199,500+"
+
+# Stott Robots Handler
+Stott.Optimizely.RobotsHandler:
+  version: "7.0.2"
+  nuget_downloads: "436,500+"
+  optimizely_downloads: "218,500+"
+  total_downloads: "655,000+"
