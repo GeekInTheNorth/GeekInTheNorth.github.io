@@ -6,10 +6,11 @@ scripts:
 {%- comment -%}
   A section page for one category: title, optional stats strip, optional introduction (the page's own
   content), optional certifications, then every article in the category grouped by year.
-  Front matter: category (required), description, stats (list of {source: articles|addons} or {value}, with label),
-  certifications: true. The article list can be filtered by category and year (archive-filter.js).
+  Front matter: category (optional: without one, every article is listed), description,
+  stats (list of {source: articles|addons} or {value}, with label), certifications: true.
+  The article list can be filtered by category and year (archive-filter.js).
 {%- endcomment -%}
-{%- assign sec_posts = site.categories[page.category] -%}
+{%- assign sec_posts = site.categories[page.category] | default: site.posts -%}
 {%- assign sec_intro = content | strip -%}
 
 <header class="wrap section-header">
