@@ -1,12 +1,11 @@
 ---
 layout: default
 scripts:
-  - nuget-downloads
   - copy
 ---
 {%- comment -%}
   Product page for an add-on. Front matter: addon (key of a file in _data/addons/), category, title, description.
-  Content comes from the add-on's data file; download counts and versions load live from NuGet.
+  Content comes from the add-on's data file; download counts and versions come from _data/nuget.yml.
   Posts in the add-on's category tagged release-notes are listed as release notes, the rest as guides.
 {%- endcomment -%}
 {%- assign pd = site.data.addons[page.addon] -%}
